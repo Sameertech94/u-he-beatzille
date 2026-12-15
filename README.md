@@ -74,3 +74,4 @@ Yes. Probability is resolved per playback pass, so an export may differ from the
 U He Beatzille is a Windows desktop application. Windows is a trademark of Microsoft Corporation. VST and ASIO are trademarks of their respective owners and are referenced only to describe compatibility. Version numbers and release dates in the table above reflect published builds.
 
 <!-- m:4b8e9e93dc -->
+
